@@ -1,0 +1,1 @@
+Project Scope: Implement a button on the homepage to increment a counter when clicked. Project Objective: Ensure the counter updates correctly when the button is clicked.
